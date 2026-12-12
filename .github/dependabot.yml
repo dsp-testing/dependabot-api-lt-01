@@ -54,6 +54,12 @@ multi-ecosystem-groups:
   g17:
     schedule:
       interval: monthly
+  g18:
+    schedule:
+      interval: monthly
+  g19:
+    schedule:
+      interval: monthly
 updates:
   - package-ecosystem: "npm"
     directory: "/g00/m00"
@@ -774,4 +780,84 @@ updates:
   - package-ecosystem: "npm"
     directory: "/g17/m09"
     multi-ecosystem-group: "g17"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m00"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m01"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m02"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m03"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m04"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m05"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m06"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m07"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m08"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g18/m09"
+    multi-ecosystem-group: "g18"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m00"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m01"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m02"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m03"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m04"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m05"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m06"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m07"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m08"
+    multi-ecosystem-group: "g19"
+    patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/g19/m09"
+    multi-ecosystem-group: "g19"
     patterns: ["*"]
